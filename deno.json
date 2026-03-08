@@ -1,0 +1,12 @@
+{
+  "tasks": {
+    "dev": "deno run --allow-read --allow-net --watch main.ts",
+    "start": "deno run --allow-read --allow-net main.ts"
+  },
+  "imports": {
+    "@std/csv": "jsr:@std/csv@^1.0.6"
+  },
+  "compilerOptions": {
+    "lib": ["deno.window"]
+  }
+}
